@@ -6,11 +6,11 @@ This repository contains the media outputs for the FFmpeg exercise. The workshee
 
 | File | Description | Approximate size |
 | --- | --- | --- |
-| Nature.mp4 | Source video | 954 KiB |
-| Nature_image.jpg | Single frame | 88 KiB |
-| Nature.gif | Full GIF | 20 MiB |
-| Nature_shortened.gif | Shortened GIF | 11 MiB |
-| Nature_smoother.gif | 2 seconds, 10 fps, 320 pixels wide | 1.7 MiB |
+| Nature.mp4 | Source video | 954 KB |
+| Nature_image.jpg | Single frame | 88 KB |
+| Nature.gif | Full GIF | 20 MB |
+| Nature_shortened.gif | Shortened GIF | 11 MB |
+| Nature_smoother.gif | 2 seconds, 10 fps, 320 pixels wide | 1.7 MB |
 
 ## Recreating the outputs
 
